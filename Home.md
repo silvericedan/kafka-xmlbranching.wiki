@@ -56,5 +56,7 @@ Finally, we create the Listener.
 
 For that, we will need first to [add confluent kafka streams dependency](https://github.com/silvericedan/kafka-xmlbranching/commit/f881fd910a2a98e9119528eeaa83d2d852734e04).
 
-Reload Maven and then we will [create configs classes and Listener service.](https://github.com/silvericedan/kafka-xmlbranching/commit/ceab5990063bf8ced230a95f985c8a49c5291eb4)
+Reload Maven.
+
+Then we will [create configs classes and Listener service.](https://github.com/silvericedan/kafka-xmlbranching/commit/ceab5990063bf8ced230a95f985c8a49c5291eb4)
 
