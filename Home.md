@@ -34,3 +34,9 @@ We will add this plugin to generate the needed classes:
 This plugin will read the schema files from "/source" location, and will generate clases inside "/packageName"
 
 Add all the [needed dependencies.](https://github.com/silvericedan/kafka-xmlbranching/commit/16c98e06eae224050199b8c3e5d8016679e0cb26)
+
+And compile Maven to generate the classes:
+
+<img width="1043" alt="Screen Shot 2021-07-05 at 11 27 44" src="https://user-images.githubusercontent.com/47505345/124486840-641d5e80-dd84-11eb-9b21-4941575b9683.png">
+
+
