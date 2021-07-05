@@ -18,3 +18,11 @@ Consider that most commonly used message exchange formats are:
 - AVRO
 - Protocol Buffers
 
+We add the practice-resources folder and the schema folder.
+
+Steps to create a solution:
+1. Create a Data Model
+2. Create the business logic
+3. Define Input-Output Channels
+4. Create Binding Interface
+5. Create Listener Method
