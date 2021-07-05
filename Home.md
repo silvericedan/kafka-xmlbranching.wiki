@@ -26,3 +26,6 @@ Steps to create a solution:
 3. Define Input-Output Channels
 4. Create Binding Interface
 5. Create Listener Method
+
+<img width="838" alt="Screen Shot 2021-07-05 at 10 29 11" src="https://user-images.githubusercontent.com/47505345/124478783-ea817280-dd7b-11eb-8c29-1afdc4afb7e5.png">
+This plugin will read the schema files from "<source>" location, and will generate clases inside "<packageName>"
