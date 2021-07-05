@@ -13,3 +13,8 @@ Look for:
 - Compatible Kafka Serializers
 - Library support (example: for parsing xml and then converting to Java object)
 
+Consider that most commonly used message exchange formats are:
+- JSON
+- AVRO
+- Protocol Buffers
+
