@@ -31,4 +31,6 @@ We will add this plugin to generate the needed classes:
 
 <img width="838" alt="Screen Shot 2021-07-05 at 10 29 11" src="https://user-images.githubusercontent.com/47505345/124478783-ea817280-dd7b-11eb-8c29-1afdc4afb7e5.png">
 
-This plugin will read the schema files from "<source>" location, and will generate clases inside "<packageName>"
+This plugin will read the schema files from "/source" location, and will generate clases inside "/packageName"
+
+Add all the [needed dependencies.](https://github.com/silvericedan/kafka-xmlbranching/commit/16c98e06eae224050199b8c3e5d8016679e0cb26)
