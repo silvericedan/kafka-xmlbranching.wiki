@@ -50,4 +50,4 @@ Then, Intellij automatically import generated sources to project.
 
 <img width="1440" alt="Screen Shot 2021-07-05 at 11 58 31" src="https://user-images.githubusercontent.com/47505345/124490449-78fbf100-dd88-11eb-8e8a-629da0a1a441.png">
 
-
+Then we [create the binding interface and data model for the created order](https://github.com/silvericedan/kafka-xmlbranching/commit/2f9ed35df25870a082984d7498bd83c43f2d2c49)
