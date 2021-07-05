@@ -60,3 +60,4 @@ Reload Maven.
 
 Then we will [create configs classes and Listener service.](https://github.com/silvericedan/kafka-xmlbranching/commit/ceab5990063bf8ced230a95f985c8a49c5291eb4)
 
+Finally [i added some comments to explain how the Listener works](https://github.com/silvericedan/kafka-xmlbranching/commit/78178cd69f71fd0b2521378f9f4d59c131d58102)
