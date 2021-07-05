@@ -39,4 +39,15 @@ And compile Maven to generate the classes:
 
 <img width="1043" alt="Screen Shot 2021-07-05 at 11 27 44" src="https://user-images.githubusercontent.com/47505345/124486840-641d5e80-dd84-11eb-9b21-4941575b9683.png">
 
+Now for being able to import this new generated classes we need to do this
+
+I'm using Maven (SpringBoot application) the solution is:
+
+1. Right click project folder
+2. Select Maven
+3. Select Generate Sources And Update Folders
+Then, Intellij automatically import generated sources to project.
+
+<img width="1440" alt="Screen Shot 2021-07-05 at 11 58 31" src="https://user-images.githubusercontent.com/47505345/124490449-78fbf100-dd88-11eb-8e8a-629da0a1a441.png">
+
 
