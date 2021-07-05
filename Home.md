@@ -18,7 +18,7 @@ Consider that most commonly used message exchange formats are:
 - AVRO
 - Protocol Buffers
 
-We add the practice-resources folder and the schema folder. [in this commit](https://github.com/silvericedan/kafka-xmlbranching/commit/095a80401fadafe8406c569fc9392690a6b19c99)
+We add the practice-resources folder and the schema folder [in this commit.](https://github.com/silvericedan/kafka-xmlbranching/commit/095a80401fadafe8406c569fc9392690a6b19c99)
 
 Steps to create a solution:
 1. Create a Data Model
